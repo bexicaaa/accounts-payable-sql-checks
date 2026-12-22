@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated reports
+output/
+
+# Local database
+data/*.db
+
+# Temporary Excel files
+~$*.xlsx
