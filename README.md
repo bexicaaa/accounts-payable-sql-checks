@@ -57,6 +57,7 @@ The project includes six SQL queries:
 | 06 – Monthly overview | Calculates monthly and cumulative invoice totals | GROUP BY, Window Functions |
 
 ## Project Structure
+```text
 accounts-payable-sql-checks/
 │
 ├── src/
@@ -76,6 +77,7 @@ accounts-payable-sql-checks/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
 
 ## Installation & Setup
 
