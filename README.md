@@ -57,12 +57,13 @@ The project includes six SQL queries:
 | 06 – Monthly overview | Calculates monthly and cumulative invoice totals | GROUP BY, Window Functions |
 
 ## Project Structure
-
-```text
 accounts-payable-sql-checks/
 │
-├── data/
-│   └── racuni.db
+├── src/
+│   ├── __init__.py
+│   ├── generate_db.py
+│   ├── check_db.py
+│   └── run_checks.py
 │
 ├── sql/
 │   ├── 01_racuni_bez_dobavljaca.sql
@@ -72,18 +73,9 @@ accounts-payable-sql-checks/
 │   ├── 05_racuni_bez_stavki.sql
 │   └── 06_mjesecni_pregled.sql
 │
-├── src/
-│   ├── __init__.py
-│   ├── generate_db.py
-│   └── run_checks.py
-│
-├── output/
-│   └── sql_provjere.xlsx
-│
+├── .gitignore
 ├── requirements.txt
-├── README.md
-└── .gitignore
-```
+└── README.md
 
 ## Installation & Setup
 
